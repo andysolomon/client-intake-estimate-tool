@@ -1,0 +1,26 @@
+Project: Client Intake + Estimate Tool
+Status: IN PROGRESS
+
+Last Updated: 2026-03-12 16:41 EDT
+
+Milestones
+[x] M1 - Project scaffold (Vite + React + TS)
+[ ] M2 - Define form schema + estimate model
+[ ] M3 - Build multi-step intake UI
+[ ] M4 - Build estimate engine + output panel
+[ ] M5 - Add tests, lint, typecheck
+[ ] M6 - Deploy to Vercel
+[ ] M7 - Update portfolio case-study page
+
+Current Task
+- Hand off scaffolded repo and implementation plan.
+
+Blockers
+- [NONE]
+
+Notes
+- Keep assumptions transparent in estimate output.
+- Avoid fake metrics in portfolio copy.
+
+Change Log
+- [2026-03-12 16:41 EDT] Scaffold created and initial tracker added.
